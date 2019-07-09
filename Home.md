@@ -8,7 +8,7 @@ Please not that this encryption is very easily cracked. Use your common sense an
 It's main purpose is to stop someone who is borrowing your machine opening your text file and reading it.  
 
 
-For the key, choose a number.
+Currently the key must be a number.
 
 Example use:
 SecureNotes 2019 D:/test.txt
